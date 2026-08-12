@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="landing-page">
+            <section class="top-section">
+            <nav>
+                <div class="nav-left">
+                <p>Home</p>
+                <p>About</p>
+                <p>Contact</p>
+                <p>BUY</p>
+                <p>Gallery</p>
+                <p>Journal</p>
+                </div>
+    
+            </nav>
+            <section class="heading">
+                <h1>PETER-PARKER</h1>
+            </section>
+                
+            </section>
+            <section class="bottom-section">
+                <img src="https://i.pinimg.com/736x/b5/7b/c6/b57bc6f55a459d24a77745735dc78e7a.jpg" alt="Landing Page Image">
+            </section> "
+        </section>
+        <section class="list-page">
+            <div class="list-div">
+                <div class="list-number">
+                    <h1>2017</h1>
+                </div>
+                <div class="list-info">
+                    <div class="list-discription">
+                        <p>Spider-Man: Homecoming (2017) is a massive hit. It grossed over $880.9 million worldwide against a production budget of $175 million.</p>
+                    </div>
+                    <div class="list-images">
+                        <img src="https://i.pinimg.com/1200x/94/33/fe/9433fe1a479119875fe04f5b6441bab0.jpg" alt="Spider-Man Homecoming poster">
+                        <img src="https://i.pinimg.com/736x/ba/97/27/ba9727e01171515b65629096906b94cd.jpg" alt="Spider-Man action shot">
+                    </div>
+                </div>
+            </div>
+
+            <div class="list-div">
+                <div class="list-number">
+                    <h1>2019</h1>
+                </div>
+                <div class="list-info">
+                    <div class="list-discription">
+                        <p>Spider-Man: Far From Home (2019) follows Peter Parker on a class trip that turns into a global adventure.</p>
+                    </div>
+                    <div class="list-images">
+                        <img src="https://i.pinimg.com/1200x/48/54/99/4854994674c2da4bc8ca3878c62a1546.jpg" alt="Far From Home scene">
+                        <img src="https://i.pinimg.com/736x/23/de/31/23de315505b0028eecef76ead4b9b127.jpg" alt="Spider-Man portrait">
+                    </div>
+                </div>
+            </div>
+
+            <div class="list-div">
+                <div class="list-number">
+                    <h1>2021</h1>
+                </div>
+                <div class="list-info">
+                    <div class="list-discription">
+                        <p>Spider-Man: No Way Home (2021) brings together heroes, emotions, and a multiverse-sized emotional payoff.</p>
+                    </div>
+                    <div class="list-images">
+                        <img src="https://i.pinimg.com/736x/d5/2c/4d/d52c4d0cfe65fcae678d70d4a531657a.jpg" alt="No Way Home hero scene">
+                        <img src="https://i.pinimg.com/1200x/0c/13/33/0c1333961a2f3c4b4db3f3f30d41b9e4.jpg" alt="Spider-Man close-up">
+                    </div>
+                </div>
+            </div>
+            <section class="marque-wrapper">
+                <div class="marque-track">
+                    <img src="https://i.pinimg.com/1200x/da/45/43/da4543a6a790a6b3109aedcb54deca29.jpg">
+                    <img src="https://i.pinimg.com/1200x/d7/95/4c/d7954ce612c273b67321b0a4cada97c3.jpg">
+                    <img src="https://i.pinimg.com/1200x/95/67/ae/9567aed9162c5a69a3d99cd2dc7536b4.jpg">
+                    <img src="https://i.pinimg.com/736x/f2/db/56/f2db56d6c2b539086a4cc8c83152f09f.jpg">
+                </div>
+                 <div class="marque-track">
+                     <img src="https://i.pinimg.com/1200x/da/45/43/da4543a6a790a6b3109aedcb54deca29.jpg">
+                    <img src="https://i.pinimg.com/1200x/d7/95/4c/d7954ce612c273b67321b0a4cada97c3.jpg">
+                    <img src="https://i.pinimg.com/1200x/95/67/ae/9567aed9162c5a69a3d99cd2dc7536b4.jpg">
+                    <img src="https://i.pinimg.com/736x/f2/db/56/f2db56d6c2b539086a4cc8c83152f09f.jpg">
+                 </div>
+            </section>
+        </section>
+    </main>
+    <script>
+        const bottomSection = document.querySelector('.bottom-section');
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    bottomSection.classList.add('animate');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+        if (bottomSection) {
+            observer.observe(bottomSection);
+        }
+    </script>
+</body>
+</html>
